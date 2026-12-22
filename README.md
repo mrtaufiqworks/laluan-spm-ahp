@@ -8,6 +8,16 @@ Study pathway recommender for SPM school leavers, using the Analytic Hierarchy P
 
 My final year project in Computer Science. The system first filters study options by SPM results, then ranks four pathways (Asasi, Diploma, Matrikulasi and STPM) by what matters most to the student.
 
+## Screenshots
+
+**Ranked pathways, with the contribution of each factor**
+
+![Ranked study pathways with scores](docs/screenshots/results.jpg)
+
+| Eligibility check | Pairwise comparison |
+|---|---|
+| ![Eligible courses by pathway](docs/screenshots/eligibility.jpg) | ![Comparing two factors on a 1 to 9 scale](docs/screenshots/pairwise-comparison.jpg) |
+
 ## Features
 
 - Eligibility check against entry requirements, based on SPM grades
